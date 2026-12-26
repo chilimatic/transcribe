@@ -80,3 +80,7 @@ See `transcribe --help`.
 
 - Ctrl-C loses the file in progress; finished files are kept, and a rerun skips them.
 - Whisper can drop words when the exact same sentence is spoken twice in a row.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

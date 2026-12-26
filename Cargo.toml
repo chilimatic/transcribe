@@ -2,6 +2,7 @@
 name = "transcribe"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 description = "Turn the speech in video and audio files into readable text, locally with Whisper"
 
 [features]
