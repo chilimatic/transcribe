@@ -1,0 +1,19 @@
+[package]
+name = "transcribe"
+version = "0.1.0"
+edition = "2024"
+description = "Turn the speech in video and audio files into readable text, locally with Whisper"
+
+[features]
+default = ["gpu"]
+# GPU through whisper.cpp's Vulkan backend. CUDA 13 cannot target Pascal cards such as the GTX 1060.
+gpu = ["whisper-rs/vulkan"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+dirs = "7.0.0"
+indicatif = "0.18.6"
+sha2 = "0.11.3"
+ureq = "3.6.0"
+whisper-rs = "0.16.0"
