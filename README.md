@@ -14,8 +14,15 @@ Turn the speech in video and audio files into readable text. Everything runs loc
 ## Install
 
 ```sh
-cargo install --path .
+# Arch / Manjaro
+sudo pacman -S ffmpeg cmake clang vulkan-headers shaderc
+# Debian / Ubuntu
+sudo apt install ffmpeg cmake clang libvulkan-dev glslc
+
+cargo install --git https://github.com/chilimatic/transcribe
 ```
+
+From a local checkout: `cargo install --path .`
 
 ## Use
 
